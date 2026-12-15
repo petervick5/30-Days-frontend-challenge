@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+    <meta name="description" content="Running my Timetable">
+    <meta name="viewport" content="width=device-width, initial-scale=1">  
+   <meta name="robots" content="index, follow">
+   <title>Students Registration Form</title>
+    </head>
+    <body>
+        <h1>Students Registration</h1>
+        <form action="#" method="post">
+    <!-- Grouped Student Details Section -->
+    <fieldset>
+      <legend>Student details</legend>
+
+      <!-- Full Name (Required) -->
+      <label for="fullname">Full name:</label>
+      <input type="text" id="fullname" name="fullname" required>
+      <br><br>
+
+      <!-- Email (Required) -->
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+      <br><br>
+
+      <!-- Password -->
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password">
+      <br><br>
+
+      <!-- Date of Birth -->
+      <label for="dob">Date of birth:</label>
+      <input type="date" id="dob" name="dob">
+      <br><br>
+
+      <!-- Gender Radio Buttons (Shared 'name' attribute) -->
+      <label>Gender:</label>
+      <input type="radio" id="male" name="gender" value="male">
+      <label for="male">Male</label>
+
+      <input type="radio" id="female" name="gender" value="female">
+      <label for="female">Female</label>
+
+      <input type="radio" id="other" name="gender" value="other">
+      <label for="other">Other</label>
+      <br><br>
+
+      <!-- Course Dropdown -->
+      <label for="course">Course:</label>
+      <select id="course" name="course">
+        <option value="html">HTML</option>
+        <option value="css">CSS</option>
+        <option value="javascript">JavaScript</option>
+      </select>
+      <br><br>
+
+      <!-- Interests Checkboxes -->
+      <label>Interests:</label>
+      <input type="checkbox" id="coding" name="interests" value="coding">
+      <label for="coding">Coding</label>
+
+      <input type="checkbox" id="design" name="interests" value="design">
+      <label for="design">Design</label>
+
+      <input type="checkbox" id="gaming" name="interests" value="gaming">
+      <label for="gaming">Gaming</label>
+      <br><br>
+
+      <!-- Message Textarea -->
+      <label for="message">Message:</label><br>
+      <textarea id="message" name="message" rows="4" cols="40"></textarea>
+    </fieldset>
+    <br>
+
+    <!-- Submit and Reset Buttons -->
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+    
+  </form>
+    </body>
