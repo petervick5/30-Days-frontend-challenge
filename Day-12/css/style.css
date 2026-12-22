@@ -1,0 +1,79 @@
+/* Element selector*/
+body{
+font-family: "poppins", sans-serif;
+font-size: 1rem;
+line-height: 1.6;
+color: #070707; /*Hex*/
+background-color: hsl(153, 71%, 81%); /*hsl (#ADF1D2)*/
+margin: 0;
+}
+h1{
+    font-size: 3rem;
+}
+p{
+    color: #070707;
+    line-height: 1.6;
+}
+a{
+    color: #755B69; /*Hex: dusty mauve*/
+    text-decoration: none;
+    font-weight: 600;
+
+}
+/* group selector */
+h1, h2, h3{
+    font-family: "Montserrat", sans-serif;
+    color: rgb(85 53 85); /*RGB: Deep plum (#553555)*/
+}
+    h2{
+font-size: 1.5rem;
+font-weight: 600;
+letter-spacing: 1px;
+text-transform: uppercase;
+border-bottom: 2px solid hsl (153, 29%, 68%);/*HSL: Sage mint (#96C5B0)*/
+padding: 0.4rem;
+    }
+/* class selector */
+.card{
+    background-color: #f3eaea;
+    padding: 16px;
+    border-radius: 0.5rem;
+    box-shadow: 0 0 10px rgba(7,7,7,0.1);
+    margin-bottom: 16px;
+    border-left: 4px solid #96C5B0;
+}
+/* id selector */
+#main-title{
+    text-transform: uppercase;
+    color: white;
+}
+/* descendant selector ( styles links inside <nav> only */
+nav a {
+    text-decoration: none;
+    font-weight: bold;
+    margin-right: 15px;
+}
+/* hero section */
+.hero {
+    background-image:linear-gradient(rgba(85, 53, 85, 0.8), rgba(7,7,7,0.75)), url("../images/hero.jpeg");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    color: white;
+    padding: 4rem 1.5rem;
+}
+section{
+    background-color: #ADF1D2;
+    padding: 1.5rem;
+    margin: 1rem;
+}
+nav ul{
+    list-style: none;
+    padding: 0;
+}
+nav a{
+    color: #ADF1D2;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 10px;
+}

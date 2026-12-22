@@ -1,0 +1,93 @@
+*{
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    line-height: 1.5;
+}
+.navbar{
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: red;
+    color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 24px;
+
+}
+.navbar a{
+    color: #fff;
+    text-decoration: none;
+    margin-left: 16px;
+}
+.section{
+    padding: 48px 42px;
+    min-height: 420px;
+}
+.tall{
+    min-height: 900px;
+}
+/*relative offset*/
+.card{
+    position: relative;
+    max-width: 360px;
+    padding: 24px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: #fff;
+}.practice-box{
+    position: relative;
+    top: 12px;
+    left: 24px;
+    display: inline-block;
+    padding: 12px 16px;
+    background: #e2e8f0;
+    margin-bottom: 32px;
+
+}
+.badge{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 4px 8px;
+    font-size: 0.75rem;
+    background: #0b2a6b;
+    color: #fff;
+    border-radius: 4px;
+}
+.stack{
+    position: relative;
+    height: 180px;
+}
+.box{
+    position: absolute;
+    width: 220px;
+    height: 120px;
+    padding: 16px;
+    color: #fff;
+    border-radius: 8px;
+
+}
+.box-a{
+    top: 0;
+    left: 0;
+    background: #334155;
+    z-index: 2; /* raise to 20 to bring box on top*/
+}
+.box-b{
+    top: 40px;
+    left: 90px;
+    background: #0f766e;
+    z-index: 10;
+}
+.back-to-top{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}

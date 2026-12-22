@@ -1,0 +1,31 @@
+#title{
+color: red;
+}
+.heading{
+    color:green;
+}
+h1{
+    color:blue;
+}
+/* equal specificity-> later rule wins(cascade)*/
+.heading{
+    color:navy;
+} 
+/* test !important (beats inline orange), then remove this rule */
+#title{
+    color: purple !important;
+}
+*/
+/* inheherited vs non-inherited properties on body */
+body{
+    color: #222222;
+    font-family: Arial, sans-serif;
+    border: 2px solid #999999; /*not inherited by children*/
+}
+/* specificity scores (inline,id, class,attr,pseudo-class)
+1. .box.heading         ->0,0,2,0
+2. div.box> h1#title    ->0,1,1,2
+3. a:hover              ->0,0,1,1
+4. input[type="email"   ->0,0,1,1
+5. p::first line        ->0,0,0,2
+*/
